@@ -12,7 +12,7 @@ Choose one placement. Write down the audience, offer, campaign code, landing pag
 | --- | --- | --- |
 | Consent | Optional tags respect the test choice. Check acceptance, refusal, and withdrawal separately. | Analytics and engineering |
 | Form | The requested offer and source survive redirects. One successful request produces one submission. | Web team |
-| Measurement | For a proposed browser and server-side pair, specify how to avoid double counting a permitted event. Check both paths if deployed. | Engineering |
+| Measurement | For browser and server-to-server reporting, use the same event ID for one permitted action. Test both destinations for duplicate counts. | Engineering |
 | HubSpot | The workflow keeps the campaign code, contact history, and subscription status. | Marketing operations |
 | Salesforce | A rep gets the right lead or contact, campaign, and follow-up task. A repeat request preserves ownership. | Sales operations |
 | Email | Preview the series. Check sender authentication, bounces, suppression, and exit rules before a live send. | Email owner |
@@ -24,4 +24,4 @@ Repeat with an existing contact, a suppressed address, and a duplicate submissio
 
 Record the first mismatch, expected behavior, actual behavior, owner, and retest result. If a request never reaches sales, repair the handoff before judging the audience. If reporting counts it twice, correct the report before changing the bid.
 
-[Return to the playbooks](../README.md)
+[Check a worked example](https://github.com/silvermanjared-web/growth-architecture-os/blob/main/07-data-dictionaries/lead-and-event-checks.md) · [Return to the playbooks](../README.md)
